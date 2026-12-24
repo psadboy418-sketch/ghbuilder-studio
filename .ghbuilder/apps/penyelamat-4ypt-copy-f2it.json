@@ -1,6 +1,6 @@
 {
   "id": "penyelamat-4ypt-copy-f2it",
-  "appName": "penyelamat Copy",
+  "appName": "penyelamat",
   "packageName": "com.ghbuilder.penyelamat_copy",
   "versionName": "1.0.0",
   "versionCode": 1,
@@ -30,7 +30,7 @@
   "r8Shrink": false,
   "abiSplit": false,
   "encryptAssets": false,
-  "orientation": "auto",
+  "orientation": "landscape",
   "externalLinks": "in_app",
   "offlineMode": "card",
   "allowedDomains": [],
@@ -39,10 +39,10 @@
   "appLock": "none",
   "bottomNav": [],
   "iconBgColor": "#000000",
-  "iconPadding": 7,
+  "iconPadding": 0,
   "iconShape": "squircle",
-  "isDraft": true,
-  "updatedAt": "2026-12-24T18:32:06.533Z",
+  "isDraft": false,
+  "updatedAt": "2026-12-24T18:34:00.251Z",
   "repo": "",
   "branch": "",
   "folder": "",
@@ -63,8 +63,8 @@
   "useRepoConfig": false,
   "signingMode": "auto",
   "keyAlias": "",
-  "hasSavedKey": false,
+  "hasSavedKey": true,
   "lastSyncedCommitSha": "",
-  "lastBuildId": null,
-  "runLabel": "com.ghbuilder.penyelamat-v1-d66d8e"
+  "lastBuildId": "5075448d-0865-4189-aa5e-fafe3b08f42f",
+  "runLabel": "com.ghbuilder.penyelamat_copy-v1-507544"
 }
